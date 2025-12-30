@@ -1,0 +1,25 @@
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    top: 56px;
+    left: 0;
+}
+.flex-fill {
+    margin-left: 220px;
+}
+.nav-link:hover {
+    background-color: #495057;
+    border-radius: 6px;
+}
+.table th, .table td {
+    vertical-align: middle !important;
+}
+
+form.card {
+    border-left: 4px solid #0d6efd;
+    background: #f8f9fa;
+}
+input[type="date"], select {
+    font-size: 14px;
+}
